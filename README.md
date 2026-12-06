@@ -54,6 +54,17 @@
 
 <table align="center">
 <tr>
+<td colspan="2" valign="top">
+
+<h3 align="center">원큐(OneQ) — AI 제안 발표 리허설 코치</h3>
+<p align="center"><img src="https://skillicons.dev/icons?i=py,fastapi,postgres,docker" height="32" /></p>
+<p align="center"><sub>SK AX SKALA 4기 최종 프로젝트 · SKT 사내업무혁신 과제 · 5인 팀 · 2026.10–12 · <b>본인: AI 분석 엔진 담당·엔진 리뷰어</b></sub></p>
+
+발표 영상을 제안서·RFP와 대조해 빠뜨린 메시지와 틀린 숫자를 짚어 주는 서비스입니다. 분석 엔진(FastAPI)을 처음부터 만들었습니다. '모델은 감지, 점수는 규칙 코드, LLM은 점수 변경 불가'로 설계했고, STT 4종을 비교해 글자 오류율 <b>0.9%</b> 모델을 골랐습니다. 메시지 전달 판정 90건에서 잘못된 '전달' 판정 <b>0건</b>. 직접 영상 6편을 채점해 AI가 후하다는 것(평균 오차 1.82)을 확인하고 기준표를 고쳤습니다. <sub>(팀 저장소는 과제 특성상 비공개)</sub>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <h3 align="center"><a href="https://github.com/5solemi5/stacklens">StackLens</a></h3>
