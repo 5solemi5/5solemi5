@@ -32,6 +32,16 @@
 
 <br/>
 
+<h3 align="center">Data Projects</h3>
+
+<p align="center">
+<a href="https://github.com/5solemi5/adsp-3q-pass-prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/5solemi5/5solemi5/main/assets/mini-adsp-dark.png"><img src="https://raw.githubusercontent.com/5solemi5/5solemi5/main/assets/mini-adsp-light.png" alt="ADsP 3문항 합격 예측 — RandomForest 0.82→0.85" width="32%"></picture></a>
+<a href="https://github.com/5solemi5/data-farmers-meal-price"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/5solemi5/5solemi5/main/assets/mini-farmers-dark.png"><img src="https://raw.githubusercontent.com/5solemi5/5solemi5/main/assets/mini-farmers-light.png" alt="급식 식재료 가격 예측 — WAPE 0.320→0.181" width="32%"></picture></a>
+<a href="https://github.com/5solemi5/webtoon-data-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/5solemi5/5solemi5/main/assets/mini-webtoon-dark.png"><img src="https://raw.githubusercontent.com/5solemi5/5solemi5/main/assets/mini-webtoon-light.png" alt="웹툰 데이터 플랫폼 — dbt dashboard 모델 13종" width="32%"></picture></a>
+</p>
+
+<br/>
+
 <h3 align="center">Tech Stack</h3>
 
 <p align="center"><img src="https://skillicons.dev/icons?i=py,java,ts,fastapi,spring,postgres,react,vue,nextjs,docker,kubernetes,aws,githubactions,supabase,git&perline=15" alt="Python, Java, TypeScript, FastAPI, Spring, PostgreSQL, React, Vue, Next.js, Docker, Kubernetes, AWS, GitHub Actions, Supabase, Git" width="92%" /></p>
