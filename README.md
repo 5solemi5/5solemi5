@@ -2,15 +2,15 @@
 
 <img src="https://raw.githubusercontent.com/5solemi5/5solemi5/main/profile.png" alt="5solemi5's Github" width="440" />
 
-<h3>EJ04 &nbsp;·&nbsp; Full-Stack Engineer &nbsp;·&nbsp; Data &amp; AI</h3>
+<h3>EJ04 &nbsp;·&nbsp; AI Service Engineer &nbsp;·&nbsp; Data &amp; Backend</h3>
 
 <p><b>데이터에서 시작해 서비스까지 만듭니다</b></p>
-<p><sub>Spring Boot &nbsp;·&nbsp; React &nbsp;·&nbsp; Vue &nbsp;·&nbsp; Python</sub></p>
+<p><sub>Python &nbsp;·&nbsp; FastAPI &nbsp;·&nbsp; LangGraph &nbsp;·&nbsp; Spring Boot &nbsp;·&nbsp; SQL</sub></p>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Seoul,_Republic_of_Korea-4F46E5?style=flat-square&logo=googlemaps&logoColor=white" />
-<img src="https://img.shields.io/badge/Focus-Backend_&_Full--Stack-06B6D4?style=flat-square" />
+<img src="https://img.shields.io/badge/Focus-AI_·_Data_·_Backend-06B6D4?style=flat-square" />
 <img src="https://komarev.com/ghpvc/?username=5solemi5&style=flat-square&color=4F46E5&label=profile+views" />
 
 </div>
@@ -21,9 +21,9 @@
 
 <div align="center">
 
-데이터 분석과 딥러닝에서 출발해, 지금은 <b>백엔드와 풀스택</b>을 만듭니다.<br/>
-교재의 실습 구성을 그대로 따르기보다 <b>실무에서 쓰는 구성으로 다시 설계</b>하는 편입니다.<br/>
-재고 오버셀 · 포인트 정합성 · 데드락처럼 <b>눈에 보이지 않는 문제를 실측으로 검증</b>하는 작업에 관심이 많습니다.
+데이터 파이프라인과 분석에서 출발해, 지금은 <b>LLM 에이전트와 AI 서비스</b>를 백엔드까지 만듭니다.<br/>
+<b>나아졌는지 숫자로 확인하기 전에는 넘기지 않습니다.</b> 고치기 전에 먼저 재고, 불리한 측정 결과도 남깁니다.<br/>
+숫자와 판정은 코드가, 문장은 LLM이 맡도록 나눠 <b>LLM이 지어내지 못하는 구조</b>를 설계하는 데 관심이 많습니다.
 
 </div>
 
@@ -35,18 +35,18 @@
 <p align="center"><img src="https://skillicons.dev/icons?i=java,py,ts,js" /></p>
 
 <p align="center"><b>Backend</b></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=spring,hibernate,gradle,postgres,mysql" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=fastapi,spring,hibernate,postgres,mysql" /></p>
 
 <p align="center"><b>Frontend</b></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=react,vue,vite,tailwind,html,css" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=react,vue,nextjs,vite,tailwind" /></p>
 
 <p align="center"><b>Data &amp; AI</b></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=tensorflow,sklearn" /></p>
-<p align="center"><sub>Keras · Apache Airflow · pandas · NumPy</sub></p>
+<p align="center"><sub>LangChain · LangGraph · MCP · RAG · LightGBM · faster-whisper · MediaPipe · Airflow · Spark · dbt · DuckDB</sub></p>
 
 <p align="center"><b>Infra &amp; Tools</b></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=docker,supabase,vercel,git,github" /></p>
-<p align="center"><sub>Testcontainers · JUnit 5</sub></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,supabase,vercel,git" /></p>
+<p align="center"><sub>pytest · Testcontainers · JUnit 5 · LangSmith</sub></p>
 
 <br/>
 
@@ -56,28 +56,46 @@
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center"><a href="https://github.com/5solemi5/skala-shop">SKALA SHOP</a></h3>
-<p align="center"><img src="https://skillicons.dev/icons?i=spring,postgres,react,docker" height="32" /></p>
+<h3 align="center"><a href="https://github.com/5solemi5/stacklens">StackLens</a></h3>
+<p align="center"><img src="https://skillicons.dev/icons?i=py,githubactions" height="32" /></p>
 
-포인트로 주문하는 온라인 쇼핑몰. 재고 오버셀 · 포인트 정합성 · 데드락을 <b>실측으로 검증한 동시성 제어</b>가 핵심입니다. Testcontainers 로 실제 PostgreSQL 을 띄워 45건을 검증했습니다.
+SK하이닉스 AI 해커톤 2026 · <b>포트폴리오 심사·1차 예선 통과</b>. 웨이퍼맵 81만 장으로 HBM 적층 전 위험 다이를 선별합니다. 데이터 누수를 찾아 AUC 0.655→0.628로 내려가도 고친 수치로만 비교했고, 16단 양품 스택당 비용 5.3% 절감. <a href="https://stacklens-hbm.streamlit.app">데모</a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3 align="center"><a href="https://skala-vue-v2.vercel.app">오늘의 채비</a></h3>
-<p align="center"><img src="https://skillicons.dev/icons?i=vue,vite,js,vercel" height="32" /></p>
+<h3 align="center"><a href="https://github.com/5solemi5/base-ai-agent-improved">장애 대응 AI 에이전트 개선</a></h3>
+<p align="center"><img src="https://skillicons.dev/icons?i=py" height="32" /></p>
 
-같은 예보를 <b>하는 일에 따라 다르게 읽어주는</b> 날씨 서비스. 정비 · 농사 · 현장작업 · 자전거 · 등산 · 야구 · 빨래 일곱 가지 기준으로 판정합니다.
+받은 에이전트를 같은 질문 9개로 먼저 재서 원인을 찾았습니다. 처리 시간 <b>269.4초 → 51.4초</b>, 조사 누락 3 → 0건, pytest 0 → 80건. LangGraph · MCP · RAG · LangSmith.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center"><a href="https://daily-todo-app-sable.vercel.app">오늘의 할 일</a></h3>
-<p align="center"><img src="https://skillicons.dev/icons?i=react,ts,supabase,vercel" height="32" /></p>
+<h3 align="center"><a href="https://github.com/5solemi5/spendlens">SpendLens</a></h3>
+<p align="center"><img src="https://skillicons.dev/icons?i=py,fastapi,vue" height="32" /></p>
 
-미니멀 데일리 투두 앱. GitHub OAuth 로그인과 <b>Row Level Security</b> 로 "내 데이터만" 접근하도록 구성했습니다.
+카드 내역 상담 에이전트. 금액은 코드가, 문장은 LLM이 맡게 나눠 정답 <b>2/12 → 12/12</b>, 지어낸 금액 0건, 프롬프트 토큰 94.1% 절감. 저장 조치는 사람 승인 뒤에만 실행합니다.
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center"><a href="https://github.com/5solemi5/reg-radar">규제 레이더</a></h3>
+<p align="center"><img src="https://skillicons.dev/icons?i=nextjs,fastapi,supabase" height="32" /></p>
+
+법령 변경이 내 업무에 주는 영향만 골라 알려 주는 Agent. 원문 대조를 통과한 인용만 보여 <b>화면 인용 일치율 100%</b>, 재현율·정밀도 50%·50% → 100%·80%.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center"><a href="https://github.com/5solemi5/skala-shop">SKALA SHOP</a></h3>
+<p align="center"><img src="https://skillicons.dev/icons?i=spring,postgres,react,docker" height="32" /></p>
+
+재고 10개에 동시 주문 100건 → <b>95건 오버셀을 재현</b>하고 비관적 락으로 정확히 10건만 판매. 포인트는 낙관적 락+재시도로 주문 거부 9 → 0건. Testcontainers 45건.
 
 </td>
 <td width="50%" valign="top">
@@ -96,10 +114,10 @@ Riot Games API 로 수집한 <b>하루 20만 건</b> 경기 데이터를 전처�
 <h2 align="center">Journey</h2>
 
 <table align="center">
-<tr><td align="center"><b>2023</b></td><td>AI소프트웨어 전공 — 이미지 처리, Spring 웹 개발, NLP · 텍스트 마이닝</td></tr>
-<tr><td align="center"><b>2024</b></td><td>KOELECTRA 기반 건강관리 앱 리뷰 감성분석 · Java 서버 프로그래밍</td></tr>
-<tr><td align="center"><b>2025</b></td><td>Apache Airflow 데이터 파이프라인 구축 · LoL 승패 예측 딥러닝</td></tr>
-<tr><td align="center"><b>2026</b></td><td>SK AX SKALA Full-Stack Engineering — Spring Boot · React · Vue</td></tr>
+<tr><td align="center"><b>2023</b></td><td>AI소프트웨어 전공 — 이미지 처리 · Spring 웹 · NLP, KOELECTRA 리뷰 감성분석, LoL 승패 예측 딥러닝</td></tr>
+<tr><td align="center"><b>2024</b></td><td>Java 서버 프로그래밍 · 프로그래머스 데이터 엔지니어링 데브코스 5기 시작</td></tr>
+<tr><td align="center"><b>2025</b></td><td>데브코스 웹툰 데이터 플랫폼 <b>우수 프로젝트</b> (Airflow · Spark · dbt · Redshift) · 강남구 GenAI 과정 급식 가격 예측 PL, <b>우수 프로젝트상(강남구청장)</b> · 더에이아이랩 데이터분석 인턴</td></tr>
+<tr><td align="center"><b>2026</b></td><td>KT 청년취업사관학교 (멀티에이전트) · SK AX <b>SKALA 4기</b> — 최종 프로젝트 원큐(AI 발표 코칭) AI 분석 엔진 · SK하이닉스 AI 해커톤 1차 예선 통과 · 원티드 AI 챔피언십</td></tr>
 </table>
 
 <br/>
