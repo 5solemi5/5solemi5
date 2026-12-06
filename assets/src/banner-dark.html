@@ -1,0 +1,51 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+
+@font-face{font-family:NK;src:local('Noto Sans KR');}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:transparent;width:1200px;height:330px;overflow:hidden}
+body{font-family:'Noto Sans KR','Apple SD Gothic Neo',sans-serif;color:var(--fg);-webkit-font-smoothing:antialiased}
+.mono{font-family:'JetBrains Mono',monospace}
+.card{position:absolute;inset:6px;background:var(--bg);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+:root{--bg:#0F141B;--fg:#E6EDF3;--sub:#9DA7B3;--mute:#6E7781;--line:#262D36;--chip:#161C24;--grid:rgba(230,237,243,.06);--a:#8B85FF}
+.card{background:
+  radial-gradient(circle at 1px 1px,var(--grid) 1px,transparent 0) 0 0/22px 22px,var(--bg)}
+.glow{position:absolute;right:-120px;top:-160px;width:560px;height:560px;border-radius:50%;
+  background:radial-gradient(closest-side,color-mix(in srgb,var(--a) 22%,transparent),transparent)}
+.l{position:absolute;left:56px;top:50px;width:600px}
+.id{font-size:14px;color:var(--mute);letter-spacing:.5px}
+.id b{color:var(--a);font-weight:700}
+h1{font-size:50px;line-height:1.08;font-weight:800;letter-spacing:-1.2px;margin-top:18px}
+h1 span{color:var(--a)}
+.tag{font-size:19px;color:var(--sub);margin-top:14px;font-weight:500}
+.rule{margin-top:26px;display:inline-flex;gap:10px;align-items:center;font-size:15px;color:var(--fg);
+  background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:9px 16px 9px 12px;font-weight:600}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--a);box-shadow:0 0 0 4px color-mix(in srgb,var(--a) 20%,transparent)}
+.r{position:absolute;right:48px;top:42px;width:430px;background:color-mix(in srgb,var(--bg) 85%,transparent);
+  border:1px solid var(--line);border-radius:16px;padding:18px 20px 14px;backdrop-filter:blur(4px)}
+.rh{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);letter-spacing:.6px;margin-bottom:10px}
+.row{display:grid;grid-template-columns:118px 1fr;align-items:center;gap:12px;padding:9px 0;border-top:1px dashed var(--line)}
+.row:first-of-type{border-top:0}
+.k{font-size:13px;color:var(--sub);font-weight:600;line-height:1.25}
+.bars{display:flex;flex-direction:column;gap:5px}
+.bar{display:flex;align-items:center;gap:8px;font-size:12.5px}
+.bar i{display:block;height:8px;border-radius:4px}
+.bar .b{background:var(--line)}
+.bar .f{background:var(--a)}
+.bar em{font-style:normal;color:var(--mute)}
+.bar strong{color:var(--fg)}
+</style></head><body><div class="card"><div class="glow"></div>
+<div class="l"><div class="id mono"><b>EJ04</b> &nbsp;/&nbsp; github.com/5solemi5</div>
+<h1>AI Service Engineer<br><span>Data &amp; Backend</span></h1>
+<div class="tag">데이터에서 시작해, LLM 에이전트와 AI 서비스를 백엔드까지 만듭니다.</div>
+<div class="rule"><span class="dot"></span>나아졌는지 숫자로 확인하기 전에는 넘기지 않습니다</div></div>
+<div class="r"><div class="rh mono"><span>MEASURE → FIX → RE-MEASURE</span><span>before / after</span></div>
+<div class="row"><div class="k">에이전트 처리 시간</div><div class="bars">
+<div class="bar mono"><i class="b" style="width:190px"></i><em>269.4s</em></div>
+<div class="bar mono"><i class="f" style="width:36px"></i><strong>51.4s</strong></div></div></div>
+<div class="row"><div class="k">LLM 상담 정답</div><div class="bars">
+<div class="bar mono"><i class="b" style="width:32px"></i><em>2/12</em></div>
+<div class="bar mono"><i class="f" style="width:190px"></i><strong>12/12</strong></div></div></div>
+<div class="row"><div class="k">재고 10개 동시 주문</div><div class="bars">
+<div class="bar mono"><i class="b" style="width:190px"></i><em>95건 판매</em></div>
+<div class="bar mono"><i class="f" style="width:20px"></i><strong>10건 판매</strong></div></div></div>
+</div></div></body></html>
